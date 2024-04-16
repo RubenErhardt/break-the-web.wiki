@@ -50,6 +50,8 @@ Er zit een functie op mijn laptop dat ik de touchpad uit kan zetten. Dit ga ik d
 ![Screenshot 2024-04-16 152424](https://github.com/RubenErhardt/break-the-web/assets/144007147/0c9c1127-5847-4eee-b3c0-889878eafa4f)
 Zoals je kan zien op de screenshot is mijn biertje toegevoegd in de winkelmand, daar krijg je een popup van, echter kan je niet zonder muis uit deze popup door naar je winkelmand of verder shoppen. Dit is een hele grote fout! Focus state, active state, alles is goed te zien doormiddel van TAB te gebruiken. Ik ben alleen dus op deze fout gekomen die ik ook zeker ga melden. 
 
-6. JavaScript (volledig)
+## 6. JavaScript (volledig)
+Ik heb de website getest zonder JS. Een aantal features doen het niet meer, maar ik moet zeggen ik was echt heel aangenaam verrast. Veel dingen deden het gewoon nog wel. Ik kon zelfs nog dingen toevoegen in het winkelmandje, wat ik niet had verwacht. Ik was echt onder de indruk dat zoveel dingen het nog gewoon wel deden. 
 
-7. Content/Ad blockers
+## 7. Content/Ad blockers
+Geen issues of dergelijken die niet werken terwijl er een adblocker aanstaat. 
