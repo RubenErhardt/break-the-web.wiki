@@ -27,9 +27,25 @@ Gebruik het loading attribuut: Het HTML loading attribuut is een native manier o
 De website zonder afbeelding zou nog prima te gebruiken zijn. Het zorgt er wel voor dat bepaalde elementen door elkaar gaan staan, dat kan je hier zien: 
 ![Screenshot 2024-04-16 145918](https://github.com/RubenErhardt/break-the-web/assets/144007147/eeb3980b-c612-412e-b795-d148dda58b4e)
 
+## 3. Custom fonts/icon fonts
+Ik zocht een manier waarop ik dit makkelijk kon testen. Ik vond een extensie ![Screenshot 2024-04-16 150442](https://github.com/RubenErhardt/break-the-web/assets/144007147/9372a0af-e9e0-4ed9-bb18-89a82b4211ad)
 
-3. Custom fonts/icon fonts
-4. Kleur & kleurenblindheid
+Er veranderen een paar kleine dingetjes wanneer ik costom fonts/icon fonts uitzet, dingen zoals een winkelwagentje zijn niet meer zichtbaar, maar dit zijn kleine dingetjes, over het algemeen is de website nog heel goed bruikbaar. 
+### AAN
+![Screenshot 2024-04-16 150758](https://github.com/RubenErhardt/break-the-web/assets/144007147/223453f1-2a8a-4af8-a1cc-0dc5be1879ec)
+### UIT
+![Screenshot 2024-04-16 150812](https://github.com/RubenErhardt/break-the-web/assets/144007147/cf027aa1-8cf4-4a43-8166-d8e3987dace5)
+
+
+## 4. Kleur & kleurenblindheid
+### "Color Contrast Checker" van WAVE
+https://wave.webaim.org/report#/https://www.drinkhut.nl
+Er zijn aardig wat contrast errors uit deze kleurentest gekomen
+
+### Colorblinding" extensie 
+
+#### Note
+Kleurenblindheid eigenlijk iemand laten testen die kleurenblind is..... 
 5. Muis/Trackpad
 6. JavaScript (volledig)
 7. Content/Ad blockers
