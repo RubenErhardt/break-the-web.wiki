@@ -43,13 +43,13 @@ Er zijn aardig wat contrast errors uit deze kleurentest gekomen
 
 ### Colorblinding" extensie 
 ![Screenshot 2024-04-16 151936](https://github.com/RubenErhardt/break-the-web/assets/144007147/4a56688a-7c95-42a3-81b2-4c368bde89aa)
-in mijn optiek kan je alles nog prima doen, heb verschillende kleurenblindmodes getest met sterkte en al maar kleurenblindheid eigenlijk iemand laten testen die kleurenblind is..... 
+in mijn optiek kan je alles nog prima doen en zien, soms zien kleuren van het flesje of blikje een beetje apart eruit maar dat maakt in principe niet heel veel uit. Ik heb verschillende kleurenblindmodes getest met sterkte en al maar kleurenblindheid eigenlijk iemand laten testen die kleurenblind is..... 
 
 ## 5. Muis/Trackpad
 Er zit een functie op mijn laptop dat ik de touchpad uit kan zetten. Dit ga ik doen en kijken of ik een biertje in het winkelmandje kan krijgen en dan betalen. Allereest wil ik zeggen dat de website in de eerste instantie prima te gerbuiken is zonder muis/trackpad. De volgorde tussen sommige dingen is een beetje apart maar wel bruikbaar. Toch ben ik achter iets gekomen wat echt van belang is en best ernstig.
 ![Screenshot 2024-04-16 152424](https://github.com/RubenErhardt/break-the-web/assets/144007147/0c9c1127-5847-4eee-b3c0-889878eafa4f)
 Zoals je kan zien op de screenshot is mijn biertje toegevoegd in de winkelmand, daar krijg je een popup van, echter kan je niet zonder muis uit deze popup door naar je winkelmand of verder shoppen. Dit is een hele grote fout! Focus state, active state, alles is goed te zien doormiddel van TAB te gebruiken. Ik ben alleen dus op deze fout gekomen die ik ook zeker ga melden. 
 
-
 6. JavaScript (volledig)
+
 7. Content/Ad blockers
